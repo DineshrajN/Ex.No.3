@@ -1,8 +1,7 @@
 # EX.NO.3 – Scenario-Based Report Development Utilizing Diverse Prompting Techniques
 
-### DATE: 04.11.2026
 
-### REGISTER NUMBER: 212224050008
+### REGISTER NUMBER: 212223080012
 
 ## Aim
 
